@@ -73,9 +73,8 @@ from @lam/sftp import SftpServer, SftpConfig, SftpHandlers
 
 ## Requirements
 
-- Lammergeier compiler (`lamc`) **1.18.0 or newer**, up to the 4.x line
-  (`>=1.18, <5`).
-- `@lam/ssh` 3.0.4, resolved transitively from its pinned Git release.
+- Lammergeier compiler (`lamc`) **5.0 or newer** (`>=5.0, <6`).
+- `@lam/ssh` 3.1.0, resolved transitively from its pinned Git release.
 - Go **1.25.0 or newer**, required by `github.com/pkg/sftp v1.13.11`.
 
 ## Compliance profile
@@ -97,17 +96,17 @@ engine. Open and Mkdir creation-attribute limitations inherited from
 ## Installation
 
 Install the package directly from its Git release (tags are plain versions,
-without a `v` prefix). Its manifest resolves the pinned `@lam/ssh` 3.0.0
+without a `v` prefix). Its manifest resolves the pinned `@lam/ssh` 3.1.0
 dependency transitively:
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-sftp.git@3.7.2
+lamc install https://github.com/thallium-solutions/lam-sftp.git@3.8.0
 ```
 
 After a registry release, use the canonical scoped name:
 
 ```bash
-lamc install @lam/sftp@3.7.2
+lamc install @lam/sftp@3.8.0
 ```
 
 For sibling-checkout development, declare the package in an application project
@@ -791,7 +790,7 @@ there instead.
 
 ## Testing
 
-The tests require `lamc >=1.18.0`, stage the sibling checkouts as
+The tests require `lamc >=5.0.0`, stage the sibling checkouts as
 `extlibs/@lam/sftp` and `extlibs/@lam/ssh`, compile through public scoped
 imports, assert the `lamcontext.Context` and SSH-backed host-key integration,
 and preserve the SSH/SFTP round trip against a callback-backed in-memory store:
