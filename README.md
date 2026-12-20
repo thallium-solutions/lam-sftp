@@ -74,7 +74,7 @@ from @lam/sftp import SftpServer, SftpConfig, SftpHandlers
 ## Requirements
 
 - Lammergeier compiler (`lamc`) **5.0 or newer** (`>=5.0, <6`).
-- `@lam/ssh` 3.1.0, resolved transitively from its pinned Git release.
+- `@lam/ssh` 3.1.1, resolved transitively from its pinned Git release.
 - Go **1.25.0 or newer**, required by `github.com/pkg/sftp v1.13.11`.
 
 ## Compliance profile
@@ -96,7 +96,7 @@ engine. Open and Mkdir creation-attribute limitations inherited from
 ## Installation
 
 Install the package directly from its Git release (tags are plain versions,
-without a `v` prefix). Its manifest resolves the pinned `@lam/ssh` 3.1.0
+without a `v` prefix). Its manifest resolves the pinned `@lam/ssh` 3.1.1
 dependency transitively:
 
 ```bash

@@ -2,6 +2,13 @@
 
 All notable changes to `@lam/sftp` are documented here.
 
+## [3.8.1] - 2026-12-20
+
+### Security
+
+- Pins `@lam/ssh` 3.1.1: `golang.org/x/crypto` v0.61.0 with every published
+  fix (Go 1.26, as lamc 5.1 requires).
+
 ## [3.8.0] - 2026-12-19
 
 ### Changed
