@@ -47,7 +47,7 @@ because extracting it would destabilize the existing protocol engine. Their
 `io.ReaderAt`/`io.WriterAt`, `os.FileInfo`, and adapter-internal synchronization.
 Production controls reuse `lamerrors`, `lamos`, `lamlog`, `lamtime`,
 `lamconcurrency`, and `lamratelimit.TokenBucket` instead of reimplementing those
-facilities. `github.com/pkg/sftp v1.13.11` remains a direct Go pin;
+facilities. `github.com/pkg/sftp v1.13.13` remains a direct Go pin;
 `golang.org/x/crypto v0.55.0` is supplied transitively by `@lam/ssh`.
 
 ## Package structure
@@ -75,12 +75,12 @@ from @lam/sftp import SftpServer, SftpConfig, SftpHandlers
 
 - Lammergeier compiler (`lamc`) **5.0 or newer** (`>=5.0, <6`).
 - `@lam/ssh` 3.1.1, resolved transitively from its pinned Git release.
-- Go **1.25.0 or newer**, required by `github.com/pkg/sftp v1.13.11`.
+- Go **1.27 or newer** (lamc 5.2; `github.com/pkg/sftp v1.13.13` itself needs 1.25).
 
 ## Compliance profile
 
 `@lam/sftp` implements the complete server-side profile exposed by
-`github.com/pkg/sftp v1.13.11`: SFTP protocol version 3 plus
+`github.com/pkg/sftp v1.13.13`: SFTP protocol version 3 plus
 `hardlink@openssh.com`, `posix-rename@openssh.com`, and
 `statvfs@openssh.com`. The adapter implements random read/write handles,
 read-write `Open`, `Setstat`, distinct `Stat`/`Lstat`, canonical `RealPath`,

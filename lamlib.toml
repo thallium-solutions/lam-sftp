@@ -1,6 +1,6 @@
 [library]
 name = "@lam/sftp"
-version = "3.8.1"
+version = "3.8.2"
 description = "Callback-driven, storage-agnostic SFTP server for Lammergeier"
 license = "Apache-2.0"
 authors = ["Lammergeier contributors"]
@@ -14,7 +14,7 @@ lamc = ">=5.0, <6"
 "@lam/ssh" = { git = "https://github.com/thallium-solutions/lam-ssh.git", ref = "3.1.1" }
 
 [go-deps]
-"github.com/pkg/sftp" = "v1.13.11"
+"github.com/pkg/sftp" = "v1.13.13"
 
 [scripts]
 test = "python3 tests/run_lamsftp_tests.py --verbose"

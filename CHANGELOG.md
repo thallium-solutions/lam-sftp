@@ -2,6 +2,13 @@
 
 All notable changes to `@lam/sftp` are documented here.
 
+## [3.8.2] - 2026-12-20
+
+### Security
+
+- `github.com/pkg/sftp` v1.13.13 (was v1.13.11): fixes GO-2026-7077, a data
+  race reachable from the server's channel handling.
+
 ## [3.8.1] - 2026-12-20
 
 ### Security
